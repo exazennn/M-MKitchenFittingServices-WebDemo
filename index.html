@@ -1,0 +1,2753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>M&M Kitchen Fitting Services | Precision Kitchen Fitting in Hull & Yorkshire</title>
+  <meta name="description" content="Expert kitchen fitting, worktop installation, and full kitchen refits in Hull and Yorkshire. Martin & Margaret — 5-star rated, 17+ years experience. Free quotes.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* ===== Brand Palette – Derived from Logo ===== */
+    :root {
+      --primary: #FFA200;
+      --primary-hover: #E58D00;
+      --primary-dark: #C97900;
+
+      --bg-primary: #000000;
+      --bg-secondary: #111111;
+      --bg-card: #1C1C1C;
+
+      --text-primary: #FFFFFF;
+      --text-secondary: #B5B5B5;
+      --text-muted: #777777;
+
+      --border-color: #333333;
+
+      --bg-light: #F7F7F7;
+      --text-dark: #222222;
+
+      --font-heading: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+      --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.6);
+
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --transition: 0.3s ease;
+      --max-width: 1200px;
+    }
+
+    /* ===== Reset & Base ===== */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-primary);
+      background-color: var(--bg-primary);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    img { max-width: 100%; display: block; height: auto; }
+    iframe { max-width: 100%; border: 0; }
+    a { text-decoration: none; color: inherit; transition: color var(--transition); }
+    ul { list-style: none; }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); }
+    h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
+    h4 { font-size: 1.15rem; font-family: var(--font-body); font-weight: 600; }
+
+    p {
+      margin-bottom: 1rem;
+      font-size: 1rem;
+      color: var(--text-secondary);
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      width: 100%;
+    }
+
+    .section { padding: 5rem 0; }
+
+    .section-label {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title { margin-bottom: 1rem; }
+
+    .section-subtitle {
+      max-width: 640px;
+      margin: 0 auto 3rem;
+      text-align: center;
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+    }
+
+    /* ===== Light Section Overrides ===== */
+    .light-section {
+      background: var(--bg-light);
+      color: var(--text-dark);
+    }
+    .light-section h1, .light-section h2, .light-section h3, .light-section h4 {
+      color: #1a1a1a;
+    }
+    .light-section p { color: #4a4a4a; }
+    .light-section .section-subtitle { color: #5a5a5a; }
+    .light-section .section-label { color: var(--primary-dark); }
+
+    /* ===== Buttons ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.8rem;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all var(--transition);
+      text-align: center;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #000000;
+      border-color: var(--primary);
+    }
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+      border-color: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255, 162, 0, 0.25);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    .btn-secondary:hover {
+      background-color: var(--primary);
+      color: #000000;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255, 162, 0, 0.2);
+    }
+
+    .light-section .btn-secondary {
+      color: #1a1a1a;
+      border-color: #1a1a1a;
+    }
+    .light-section .btn-secondary:hover {
+      background-color: #1a1a1a;
+      color: #ffffff;
+    }
+
+    .btn-teal {
+      background-color: var(--primary);
+      color: #000000;
+      border-color: var(--primary);
+    }
+    .btn-teal:hover {
+      background-color: var(--primary-hover);
+      border-color: var(--primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(255, 162, 0, 0.3);
+    }
+
+    .btn-outline-white {
+      background-color: transparent;
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+    .btn-outline-white:hover {
+      background-color: var(--primary);
+      color: #000000;
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    /* ===== Header ===== */
+    .header {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      z-index: 1000;
+      background-color: transparent;
+      box-shadow: none;
+      transition: background-color var(--transition), box-shadow var(--transition);
+    }
+    .header.scrolled {
+      background-color: #000000;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.5);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.6rem 1.25rem;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      gap: 0.75rem;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    .header .logo img {
+      display: block;
+      height: 56px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .nav-links > li { position: relative; }
+    .nav-links > li > a {
+      display: block;
+      padding: 0.6rem 0.65rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #ffffff;
+      border-radius: var(--radius-sm);
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+    .nav-links > li > a:hover {
+      color: var(--primary);
+      background-color: rgba(255, 162, 0, 0.08);
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      left: 50%;
+      transform: translateX(-50%) translateY(8px);
+      background: #1C1C1C;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-lg);
+      padding: 0.75rem;
+      min-width: 240px;
+      opacity: 0;
+      visibility: hidden;
+      transition: all var(--transition);
+      border: 1px solid var(--border-color);
+      z-index: 100;
+    }
+    .dropdown-menu::before {
+      content: '';
+      position: absolute;
+      top: -6px;
+      left: 50%;
+      transform: translateX(-50%) rotate(45deg);
+      width: 12px;
+      height: 12px;
+      background: #1C1C1C;
+      border-top: 1px solid var(--border-color);
+      border-left: 1px solid var(--border-color);
+    }
+    .nav-links > li:hover .dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0);
+    }
+    .dropdown-menu a {
+      display: block;
+      padding: 0.5rem 0.9rem;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      border-radius: var(--radius-sm);
+      transition: all var(--transition);
+    }
+    .dropdown-menu a:hover {
+      background-color: rgba(255, 162, 0, 0.08);
+      color: var(--primary);
+      padding-left: 1.2rem;
+    }
+    .dropdown-menu .dropdown-divider {
+      height: 1px;
+      background: var(--border-color);
+      margin: 0.4rem 0.75rem;
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-shrink: 0;
+    }
+    .header-phone {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #ffffff;
+      white-space: nowrap;
+    }
+    .header-phone i { color: var(--primary); }
+    .header .btn {
+      padding: 0.55rem 1.1rem;
+      font-size: 0.82rem;
+      white-space: nowrap;
+    }
+
+    /* Mobile toggle */
+    .mobile-toggle {
+      display: none;
+      position: relative;
+      z-index: 1001;
+      width: 42px;
+      height: 42px;
+      background: rgba(255, 162, 0, 0.12);
+      border: none;
+      border-radius: 12px;
+      font-size: 1.15rem;
+      color: var(--primary);
+      cursor: pointer;
+      padding: 0;
+      flex-shrink: 0;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+      transition: background-color 0.25s ease, transform 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+    .mobile-toggle:hover,
+    .mobile-toggle:focus-visible {
+      background: rgba(255, 162, 0, 0.22);
+      outline: none;
+    }
+    .mobile-toggle:active { transform: scale(0.94); }
+    .mobile-toggle i {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 1em;
+      height: 1em;
+      font-size: inherit;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    @media (max-width: 1200px) {
+      .header-phone { display: none; }
+      .header .logo img { height: 48px; }
+      .nav-links > li > a { padding: 0.6rem 0.5rem; font-size: 0.8rem; }
+      .header .btn { padding: 0.5rem 0.95rem; font-size: 0.78rem; }
+    }
+
+    @media (max-width: 1024px) {
+      .mobile-toggle { display: inline-flex; }
+
+      .header::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.7);
+        -webkit-backdrop-filter: blur(3px);
+        backdrop-filter: blur(3px);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.35s ease, visibility 0s linear 0.35s;
+        z-index: -1;
+        pointer-events: none;
+      }
+      .header:has(.nav-links.open)::before {
+        opacity: 1;
+        visibility: visible;
+        transition: opacity 0.35s ease, visibility 0s linear 0s;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 320px;
+        max-width: 85vw;
+        height: 100vh;
+        height: 100dvh;
+        background: #111111;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        padding: 5rem 1.5rem 2rem;
+        border-top-left-radius: 22px;
+        border-bottom-left-radius: 22px;
+        box-shadow: -18px 0 50px rgba(0, 0, 0, 0.6);
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior: contain;
+        gap: 0.15rem;
+        z-index: 999;
+        transform: translateX(105%);
+        visibility: hidden;
+        transition:
+          transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+          visibility 0s linear 0.42s;
+        border-left: 1px solid var(--border-color);
+      }
+      .nav-links.open {
+        transform: translateX(0);
+        visibility: visible;
+        transition:
+          transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+          visibility 0s linear 0s;
+      }
+
+      .nav-links > li {
+        width: 100%;
+        border-bottom: 1px solid var(--border-color);
+      }
+      .nav-links > li:last-child { border-bottom: none; }
+      .nav-links > li > a {
+        padding: 0.9rem 0.75rem;
+        font-size: 1rem;
+        border-radius: var(--radius-sm);
+      }
+
+      .dropdown-menu {
+        position: static;
+        transform: none;
+        opacity: 1;
+        visibility: visible;
+        box-shadow: none;
+        padding: 0 0 0.5rem 0.75rem;
+        min-width: auto;
+        border: none;
+        background: transparent;
+      }
+      .dropdown-menu::before { display: none; }
+      .dropdown-menu a {
+        font-size: 0.9rem;
+        padding: 0.55rem 0.85rem;
+        color: var(--text-secondary);
+        border-radius: var(--radius-sm);
+      }
+      .dropdown-menu a:hover {
+        background-color: rgba(255, 162, 0, 0.08);
+        color: var(--primary);
+        padding-left: 1.1rem;
+      }
+
+      .header-cta .btn { display: none; }
+    }
+
+    /* ===== Hero ===== */
+    .hero {
+      position: relative;
+      min-height: 92vh;
+      min-height: 92dvh;
+      display: flex;
+      align-items: center;
+      background-color: #000;
+      background-image:
+        linear-gradient(180deg, rgba(0, 0, 0, 0.90) 0%, rgba(0, 0, 0, 0.78) 40%, rgba(0, 0, 0, 0.70) 100%),
+        url(hero.png);
+      background-repeat: no-repeat, no-repeat;
+      background-position: center center, center center;
+      background-size: cover, cover;
+      padding-top: 80px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(255, 162, 0, 0.10) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -5%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(255, 162, 0, 0.06) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+      padding: 3rem 0;
+    }
+
+    .hero-content { max-width: 560px; }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 0.4rem 1rem 0.4rem 0.6rem;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(255, 162, 0, 0.35);
+    }
+    .hero-badge i { color: var(--primary); font-size: 0.85rem; }
+
+    .hero h1 { margin-bottom: 1.25rem; line-height: 1.15; }
+    .hero h1 .accent { color: var(--primary); }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--text-secondary);
+      margin-bottom: 2rem;
+      max-width: 480px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .hero-stat-number {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1;
+    }
+    .hero-stat-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-card-stack {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+    }
+    .hero-card {
+      background: #1C1C1C;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      z-index: 2;
+    }
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero-card-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(255, 162, 0, 0.12);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+    .hero-card-header h4 { font-size: 0.95rem; color: #ffffff; }
+    .hero-card-header span { font-size: 0.8rem; color: var(--text-muted); }
+
+    .hero-service-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .hero-service-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.7rem 0.9rem;
+      background: #111111;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+    }
+    .hero-service-item i { color: var(--primary); width: 20px; text-align: center; flex-shrink: 0; }
+
+    .hero-floating-card {
+      position: absolute;
+      background: #1C1C1C;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      box-shadow: var(--shadow-md);
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      animation: float 5s ease-in-out infinite;
+    }
+    .hero-floating-card.fc-1 { top: -20px; right: -30px; animation-delay: 0s; }
+    .hero-floating-card.fc-2 { bottom: -20px; left: -30px; animation-delay: 2.5s; }
+    .hero-floating-card i { font-size: 1.2rem; color: var(--primary); }
+    .hero-floating-card span {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 3rem; text-align: center; }
+      .hero-content { max-width: 100%; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .hero-buttons { justify-content: center; }
+      .hero-stats { justify-content: center; }
+      .hero-visual { max-width: 400px; margin: 0 auto; }
+      .hero-floating-card.fc-1 { right: -10px; }
+      .hero-floating-card.fc-2 { left: -10px; }
+    }
+
+    /* ===== Trust Bar ===== */
+    .trust-bar {
+      background: var(--primary);
+      padding: 1.2rem 0;
+      overflow: hidden;
+    }
+    .trust-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: #000000;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+    .trust-item i { color: #000000; font-size: 1rem; flex-shrink: 0; }
+
+    /* ===== Services ===== */
+    .services-section { background: var(--bg-secondary); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .service-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary), var(--primary-hover));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition);
+    }
+    .service-card:hover {
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+      transform: translateY(-4px);
+      border-color: rgba(255, 162, 0, 0.3);
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      background: rgba(255, 162, 0, 0.1);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      color: var(--primary);
+      margin-bottom: 1.25rem;
+      transition: all var(--transition);
+    }
+    .service-card:hover .service-icon {
+      background: var(--primary);
+      color: #000000;
+    }
+
+    .service-card h3 { font-size: 1.25rem; margin-bottom: 0.75rem; color: #ffffff; }
+    .service-card p { font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.25rem; }
+
+    .service-card .service-link {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: gap var(--transition);
+    }
+    .service-card .service-link:hover { gap: 0.6rem; }
+    .service-card .service-link i { font-size: 0.75rem; }
+
+    @media (max-width: 900px) { .services-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .services-grid { grid-template-columns: 1fr; } }
+
+    /* ===== Why Choose ===== */
+    .why-section {
+      background: var(--bg-primary);
+      position: relative;
+      overflow: hidden;
+    }
+    .why-section::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(255, 162, 0, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+    .why-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      transition: all var(--transition);
+    }
+    .why-card:hover {
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.5);
+      transform: translateY(-3px);
+      border-color: rgba(255, 162, 0, 0.3);
+    }
+    .why-number {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: rgba(255, 162, 0, 0.35);
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+    .why-card h4 { font-size: 1.05rem; margin-bottom: 0.5rem; color: #ffffff; }
+    .why-card p { font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 0; }
+
+    @media (max-width: 900px) { .why-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .why-grid { grid-template-columns: 1fr; } }
+
+    /* ===== About / Team ===== */
+    .doctor-section { background: var(--bg-secondary); }
+
+    .doctor-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .doctor-image-wrapper {
+      position: relative;
+      display: flex;
+      justify-content: center;
+    }
+    .doctor-image-placeholder {
+      width: 100%;
+      max-width: 380px;
+      aspect-ratio: 381 / 407;
+      background: linear-gradient(160deg, #1C1C1C 0%, #2a2a2a 100%);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      color: var(--primary);
+      position: relative;
+      overflow: hidden;
+      box-shadow:
+        0 24px 56px rgba(0, 0, 0, 0.6),
+        0 0 0 8px #111111,
+        0 0 0 9px rgba(255, 162, 0, 0.35);
+    }
+    .doctor-image-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+    .doctor-image-placeholder:hover img { transform: scale(1.03); }
+    .doctor-image-placeholder::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0) 55%,
+        rgba(0, 0, 0, 0.35) 100%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .doctor-credential-badge {
+      position: absolute;
+      bottom: 2rem;
+      right: 2rem;
+      background: #1C1C1C;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 0.8rem 1.2rem;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      z-index: 2;
+    }
+    .doctor-credential-badge i { color: var(--primary); font-size: 1.1rem; }
+    .doctor-credential-badge span { font-size: 0.75rem; font-weight: 600; color: #ffffff; line-height: 1.3; }
+
+    .doctor-content h2 { margin-bottom: 0.5rem; }
+    .doctor-content .doctor-title {
+      font-size: 0.95rem;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+    }
+    .doctor-content p { font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 1.25rem; }
+
+    .doctor-credentials-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .doctor-credential-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+    .doctor-credential-item i { color: var(--primary); font-size: 0.7rem; flex-shrink: 0; }
+
+    @media (max-width: 900px) {
+      .doctor-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .doctor-image-wrapper { order: -1; }
+    }
+    @media (max-width: 480px) { .doctor-credentials-list { grid-template-columns: 1fr; } }
+
+    /* ===== Process ===== */
+    .process-section {
+      background: var(--bg-primary);
+      color: #ffffff;
+      position: relative;
+      overflow: hidden;
+    }
+    .process-section::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(255, 162, 0, 0.06) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+    .process-step {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      transition: all var(--transition);
+    }
+    .process-step:hover {
+      border-color: rgba(255, 162, 0, 0.3);
+      transform: translateY(-3px);
+    }
+    .process-step-number {
+      width: 40px;
+      height: 40px;
+      background: var(--primary);
+      color: #000000;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+    .process-step h4 { color: #ffffff; font-size: 1rem; margin-bottom: 0.5rem; }
+    .process-step p { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 0; }
+
+    @media (max-width: 900px) { .process-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .process-grid { grid-template-columns: 1fr; } }
+
+    /* ===== Testimonials ===== */
+    .testimonials-section { background: var(--bg-secondary); }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+    .testimonial-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      transition: all var(--transition);
+      position: relative;
+    }
+    .testimonial-card:hover {
+      border-color: rgba(255, 162, 0, 0.3);
+      transform: translateY(-3px);
+    }
+
+    .testimonial-stars {
+      color: var(--primary);
+      font-size: 0.8rem;
+      margin-bottom: 0.75rem;
+      display: flex;
+      gap: 0.15rem;
+    }
+    .testimonial-text {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      line-height: 1.65;
+      flex: 1;
+      margin-bottom: 1.25rem;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-color);
+    }
+    .testimonial-avatar {
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 162, 0, 0.15);
+      border: 1px solid rgba(255, 162, 0, 0.3);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+    .testimonial-author-info strong { display: block; font-size: 0.85rem; color: #ffffff; }
+    .testimonial-author-info span { font-size: 0.75rem; color: var(--text-muted); }
+
+    @media (max-width: 900px) { .testimonials-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .testimonials-grid { grid-template-columns: 1fr; } }
+
+    /* ===== Google Review CTA ===== */
+    .google-review-cta { text-align: center; margin-top: 2.5rem; }
+    .google-review-stars {
+      color: var(--primary);
+      font-size: 1.3rem;
+      letter-spacing: 0.25em;
+      margin-bottom: 0.85rem;
+      line-height: 1;
+    }
+    .google-review-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.85rem 1.8rem;
+      background: #1C1C1C;
+      color: #ffffff;
+      border: 1.5px solid var(--border-color);
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: var(--shadow-sm);
+      transition: all var(--transition);
+    }
+    .google-review-link:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+      color: #ffffff;
+    }
+    .google-review-link i.fa-google { color: #4285F4; font-size: 1.1rem; }
+    .google-review-link i.fa-arrow-right { color: var(--primary); font-size: 0.8rem; }
+
+    /* ===== Payment & Guarantee (Light Section) ===== */
+    .insurance-section { background: var(--bg-light); }
+
+    .insurance-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    .insurance-content h2 { margin-bottom: 1rem; }
+    .insurance-content p { font-size: 0.95rem; color: #4a4a4a; margin-bottom: 1.5rem; }
+
+    .insurance-logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+    .insurance-logo-item {
+      padding: 0.6rem 1.2rem;
+      background: #ffffff;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #1a1a1a;
+      border: 1px solid #E5E5E5;
+      transition: all var(--transition);
+    }
+    .insurance-logo-item:hover {
+      border-color: var(--primary);
+      background: #fff8ed;
+    }
+
+    .financing-cards { display: flex; flex-direction: column; gap: 0.75rem; }
+    .financing-card {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      background: #ffffff;
+      border: 1px solid #E5E5E5;
+      border-radius: var(--radius-md);
+      transition: all var(--transition);
+    }
+    .financing-card:hover {
+      border-color: var(--primary);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+    .financing-card-icon {
+      width: 40px;
+      height: 40px;
+      background: #FFF4E0;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary-dark);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .financing-card-info { flex: 1; min-width: 0; }
+    .financing-card-info strong { display: block; font-size: 0.9rem; color: #1a1a1a; }
+    .financing-card-info span { font-size: 0.78rem; color: #6a6a6a; }
+    .financing-card i.fa-chevron-right { color: #c0c0c0; font-size: 0.75rem; flex-shrink: 0; }
+
+    @media (max-width: 768px) { .insurance-grid { grid-template-columns: 1fr; gap: 2rem; } }
+
+    /* ===== Areas ===== */
+    .areas-wrap {
+      background: linear-gradient(135deg, #FFF4E0 0%, #FFE0B0 100%);
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .areas-wrap h2 { color: #1a1a1a; margin-bottom: 1rem; }
+    .areas-wrap p { color: #4a4a4a; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .areas-wrap .section-label { color: var(--primary-dark); }
+    .areas-inner-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+    }
+    .areas-inner-card i { color: var(--primary-dark); font-size: 1.2rem; }
+    .areas-inner-card strong { font-size: 0.9rem; color: #1a1a1a; }
+    .areas-inner-card p { font-size: 0.78rem; color: #6a6a6a; margin-bottom: 0; }
+
+    @media (max-width: 768px) {
+      .areas-wrap { grid-template-columns: 1fr; padding: 2rem; gap: 2rem; }
+    }
+
+    /* ===== FAQ (Light Section) ===== */
+    .faq-section { background: var(--bg-light); }
+
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .faq-item {
+      background: #ffffff;
+      border: 1px solid #E5E5E5;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      transition: box-shadow var(--transition);
+    }
+    .faq-item:hover { box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08); }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.25rem 1.5rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #1a1a1a;
+      text-align: left;
+      transition: background var(--transition);
+    }
+    .faq-question:hover { background: rgba(255, 162, 0, 0.04); }
+    .faq-question i {
+      color: var(--primary-dark);
+      font-size: 0.9rem;
+      transition: transform var(--transition);
+      flex-shrink: 0;
+    }
+    .faq-item.open .faq-question i { transform: rotate(180deg); }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+    }
+    .faq-item.open .faq-answer { max-height: 400px; }
+
+    .faq-answer-inner {
+      padding: 0 1.5rem 1.25rem;
+      font-size: 0.9rem;
+      color: #4a4a4a;
+      line-height: 1.7;
+    }
+
+    /* ===== CTA / Quote ===== */
+    .cta-section {
+      background: var(--bg-primary);
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: -40%;
+      right: -10%;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(255, 162, 0, 0.07) 0%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      position: relative;
+      z-index: 1;
+      align-items: start;
+    }
+    .cta-content h2 { color: #ffffff; margin-bottom: 1rem; }
+    .cta-content p { color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 2rem; max-width: 440px; }
+
+    .cta-contact-list { display: flex; flex-direction: column; gap: 1rem; }
+    .cta-contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+    .cta-contact-item i {
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 162, 0, 0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .cta-contact-item a:hover { color: var(--primary); }
+
+    .map-embed-wrapper {
+      margin-top: 2rem;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      background: #1C1C1C;
+      border: 1px solid var(--border-color);
+      width: 100%;
+    }
+    .map-embed-wrapper iframe {
+      display: block;
+      width: 100%;
+      height: 280px;
+      border: 0;
+      filter: grayscale(0.6) contrast(1.1);
+    }
+
+    /* Appointment form */
+    .appointment-form-wrapper {
+      background: #1C1C1C;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+    }
+    .appointment-form-wrapper h3 { font-size: 1.3rem; margin-bottom: 0.5rem; color: #ffffff; }
+    .appointment-form-wrapper > p { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #ffffff;
+      margin-bottom: 0.35rem;
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.7rem 0.9rem;
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      color: #ffffff;
+      background: #111111;
+      transition: all var(--transition);
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: #666666;
+    }
+    .form-group select option {
+      background: #111111;
+      color: #ffffff;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(255, 162, 0, 0.15);
+    }
+    .form-group textarea { resize: vertical; min-height: 80px; }
+
+    .form-consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+    .form-consent input[type="checkbox"] {
+      width: auto;
+      margin-top: 0.2rem;
+      accent-color: var(--primary);
+      flex-shrink: 0;
+    }
+    .form-consent label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+      font-weight: 400;
+      margin-bottom: 0;
+    }
+
+    @media (max-width: 900px) { .cta-grid { grid-template-columns: 1fr; gap: 2.5rem; } }
+
+    /* ===== Footer ===== */
+    .footer {
+      background: #000000;
+      color: var(--text-secondary);
+      padding: 4rem 0 0;
+      border-top: 1px solid var(--border-color);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .footer-brand .logo { margin-bottom: 1rem; }
+    .footer-brand .logo img {
+      display: block;
+      height: 64px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+    .footer-brand p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-social { display: flex; gap: 0.6rem; }
+    .footer-social a {
+      width: 36px;
+      height: 36px;
+      background: #1C1C1C;
+      border: 1px solid var(--border-color);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      transition: all var(--transition);
+    }
+    .footer-social a:hover {
+      background: var(--primary);
+      color: #000000;
+      border-color: var(--primary);
+    }
+
+    .footer-col h4 {
+      color: #ffffff;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: 0.6rem; }
+    .footer-col ul a {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      transition: all var(--transition);
+    }
+    .footer-col ul a:hover { color: var(--primary); padding-left: 0.25rem; }
+
+    .footer-contact li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 0.85rem;
+    }
+    .footer-contact li i {
+      color: var(--primary);
+      margin-top: 0.2rem;
+      width: 16px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .footer-contact li a { color: var(--text-muted); }
+    .footer-contact li a:hover { color: var(--primary); }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 0;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .footer-bottom p { font-size: 0.78rem; color: #555555; margin-bottom: 0; }
+    .footer-bottom-links { display: flex; gap: 1.5rem; }
+    .footer-bottom-links a { font-size: 0.78rem; color: #555555; }
+    .footer-bottom-links a:hover { color: var(--primary); }
+
+    /* ===== Back to Top ===== */
+    .back-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 44px;
+      height: 44px;
+      background: var(--primary);
+      color: #000000;
+      border: none;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(255, 162, 0, 0.3);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all var(--transition);
+      z-index: 900;
+    }
+    .back-to-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+    .back-to-top:hover { background: var(--primary-hover); transform: translateY(-2px); }
+
+    /* ===== Utilities ===== */
+    .text-center { text-align: center; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px; height: 1px;
+      padding: 0; margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      border: 0;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #1C1C1C;
+      border: 1px solid var(--primary);
+      color: #ffffff;
+      padding: 1rem 1.5rem;
+      border-radius: var(--radius-md);
+      font-size: 0.88rem;
+      box-shadow: var(--shadow-lg);
+      z-index: 2000;
+      opacity: 0;
+      transition: all 0.4s ease;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      max-width: 90vw;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .toast i { color: var(--primary); }
+
+    /* ===== Form Status ===== */
+    .form-status {
+      margin-top: 0;
+      max-height: 0;
+      overflow: hidden;
+      padding: 0;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      line-height: 1.55;
+      transition: max-height 0.35s ease, padding 0.35s ease, margin 0.35s ease;
+    }
+    .form-status.show {
+      max-height: 240px;
+      margin-top: 1rem;
+      padding: 0.8rem 1rem;
+    }
+    .form-status.success {
+      background: rgba(255, 162, 0, 0.1);
+      color: #ffffff;
+      border-left: 3px solid var(--primary);
+    }
+    .form-status.error {
+      background: rgba(216, 80, 80, 0.1);
+      color: #ff8888;
+      border-left: 3px solid #d85050;
+    }
+    .form-status strong { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .form-status.success strong i { color: var(--primary); }
+    .form-status.error strong i { color: #d85050; }
+    .form-status a { color: inherit; text-decoration: underline; font-weight: 600; }
+
+    /* ===== Responsive Breakpoints ===== */
+    @media (max-width: 1024px) {
+      .section { padding: 4rem 0; }
+      .hero { min-height: auto; padding: 100px 0 4rem; }
+      .hero-inner { padding: 1rem 0; }
+    }
+
+    @media (max-width: 768px) {
+      .section { padding: 3.25rem 0; }
+      .container { padding: 0 1.25rem; }
+      .section-subtitle { margin-bottom: 2rem; font-size: 0.95rem; }
+
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      .hero-buttons { flex-direction: column; align-items: stretch; }
+      .hero-buttons .btn { width: 100%; }
+
+      .service-card, .why-card, .testimonial-card, .process-step { padding: 1.5rem; }
+
+      .doctor-grid { gap: 2rem; }
+      .cta-grid { gap: 2rem; }
+      .footer { padding-top: 3rem; }
+      .footer-grid { gap: 2rem; }
+      .insurance-grid { gap: 2rem; }
+
+      .map-embed-wrapper iframe { height: 260px; }
+
+      .areas-wrap { grid-template-columns: 1fr !important; padding: 2rem !important; gap: 2rem !important; }
+      .areas-wrap .btn { width: 100%; justify-content: center; }
+    }
+
+    @media (max-width: 480px) {
+      .section { padding: 2.75rem 0; }
+      .container { padding: 0 1rem; }
+      .header-inner { padding: 0.5rem 0.875rem; gap: 0.5rem; }
+
+      .hero { padding: 88px 0 3rem; }
+      .hero h1 { font-size: 1.7rem; }
+      .hero p { font-size: 0.95rem; }
+      .hero-badge {
+        font-size: 0.7rem;
+        padding: 0.35rem 0.85rem 0.35rem 0.5rem;
+        margin-bottom: 1.1rem;
+      }
+
+      .hero-stats {
+        flex-wrap: wrap;
+        gap: 1rem 1.5rem;
+        justify-content: center;
+      }
+      .hero-stat-number { font-size: 1.4rem; }
+      .hero-stat-label { font-size: 0.72rem; }
+
+      .hero-card { padding: 1.5rem; }
+      .hero-service-item { font-size: 0.82rem; padding: 0.6rem 0.75rem; }
+
+      .section-subtitle { font-size: 0.9rem; margin-bottom: 1.5rem; }
+
+      .trust-bar { padding: 1rem 0; }
+      .trust-bar-inner { gap: 0.75rem 1rem; }
+      .trust-item { font-size: 0.72rem; gap: 0.4rem; }
+      .trust-item i { font-size: 0.85rem; }
+
+      .service-card, .why-card, .testimonial-card, .process-step {
+        padding: 1.25rem;
+        border-radius: var(--radius-md);
+      }
+      .service-card h3 { font-size: 1.1rem; }
+      .why-number { font-size: 2rem; }
+
+      .doctor-credentials-list { grid-template-columns: 1fr; gap: 0.6rem; }
+
+      .process-step-number { width: 34px; height: 34px; font-size: 0.85rem; }
+
+      .faq-question { padding: 1rem 1.15rem; font-size: 0.88rem; }
+      .faq-answer-inner { padding: 0 1.15rem 1rem; font-size: 0.85rem; }
+
+      .cta-contact-item { font-size: 0.85rem; }
+      .cta-contact-item i { width: 34px; height: 34px; font-size: 0.9rem; }
+
+      .appointment-form-wrapper { padding: 1.25rem; }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        font-size: 0.85rem;
+        padding: 0.65rem 0.8rem;
+      }
+
+      .areas-wrap { padding: 1.5rem !important; }
+
+      .footer { padding-top: 2.5rem; }
+      .footer-grid { gap: 1.75rem; }
+      .footer-brand p { font-size: 0.82rem; }
+      .footer-col ul a, .footer-contact li { font-size: 0.82rem; }
+
+      .nav-links { max-width: 85vw; }
+
+      .back-to-top { bottom: 1rem; right: 1rem; width: 40px; height: 40px; }
+
+      .map-embed-wrapper iframe { height: 220px; }
+    }
+
+    @media (max-width: 440px) {
+      .header .logo img { height: 40px; }
+      .hero h1 { font-size: 1.6rem; }
+      .hero p { font-size: 0.92rem; }
+      .section-title { font-size: 1.45rem; }
+      .hero-floating-card { display: none; }
+      .trust-item { font-size: 0.7rem; }
+      .why-grid { gap: 1rem; }
+      .why-card { padding: 1.15rem; }
+      .why-number { font-size: 1.75rem; }
+      .services-grid { gap: 1rem; }
+      .service-card { padding: 1.15rem; }
+      .service-card h3 { font-size: 1.05rem; }
+      .service-card p { font-size: 0.85rem; }
+      .testimonials-grid { gap: 1rem; }
+      .testimonial-card { padding: 1.15rem; }
+      .testimonial-text { font-size: 0.85rem; }
+      .process-grid { gap: 1rem; }
+      .process-step { padding: 1.15rem; }
+      .faq-question { font-size: 0.85rem; padding: 0.9rem 1rem; }
+      .faq-answer-inner { font-size: 0.82rem; padding: 0 1rem 0.9rem; }
+      .form-group label { font-size: 0.75rem; }
+      .footer-col h4 { font-size: 0.82rem; }
+      .footer-col ul a, .footer-contact li { font-size: 0.78rem; }
+      .map-embed-wrapper iframe { height: 200px; }
+      .footer-brand .logo img { height: 52px; }
+    }
+
+    @media (max-width: 412px) {
+      .hero h1 { font-size: 1.55rem; }
+      .section-title { font-size: 1.4rem; }
+      .hero-badge { font-size: 0.65rem; }
+      .header .logo img { height: 38px; }
+      .btn { font-size: 0.85rem; padding: 0.7rem 1.3rem; }
+      .hero-buttons .btn { font-size: 0.85rem; padding: 0.75rem 1.25rem; }
+      .map-embed-wrapper iframe { height: 190px; }
+    }
+
+    @media (max-width: 375px) {
+      .container { padding: 0 0.875rem; }
+      .header-inner { padding: 0.45rem 0.75rem; }
+      .hero h1 { font-size: 1.45rem; }
+      .section-title { font-size: 1.3rem; }
+      .hero-stat-number { font-size: 1.25rem; }
+      .hero-stat-label { font-size: 0.68rem; }
+      .map-embed-wrapper iframe { height: 180px; }
+    }
+
+    @media print {
+      .header, .back-to-top, .toast, .mobile-action-bar { display: none; }
+      body { font-size: 12pt; background: #fff; color: #000; }
+    }
+
+    @media (max-width: 768px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ===== Sticky Mobile Action Bar ===== */
+    .mobile-action-bar {
+      display: none;
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      z-index: 950;
+      background: #111111;
+      box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.5);
+      border-top: 1px solid var(--border-color);
+      padding: 0.5rem 0.6rem;
+      padding-bottom: calc(0.5rem + env(safe-area-inset-bottom, 0px));
+      gap: 0.5rem;
+      grid-template-columns: 1fr 1fr;
+    }
+    .mobile-action-bar a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.7rem 0.75rem;
+      border-radius: 50px;
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-align: center;
+      white-space: nowrap;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .mobile-action-bar a:active { transform: scale(0.97); }
+
+    .mobile-action-bar .mab-call {
+      background: rgba(255, 162, 0, 0.12);
+      color: #ffffff;
+      border: 1.5px solid var(--primary);
+    }
+    .mobile-action-bar .mab-call i { color: var(--primary); }
+
+    .mobile-action-bar .mab-book {
+      background: var(--primary);
+      color: #000000;
+      border: 1.5px solid var(--primary);
+    }
+    .mobile-action-bar .mab-book i { color: #000000; }
+
+    .nav-call-item { display: none; }
+
+    @media (max-width: 1024px) {
+      .mobile-action-bar { display: grid; }
+      body { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+      .back-to-top { bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+      .toast { bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+
+      .nav-call-item {
+        display: block;
+        margin-top: 1rem;
+        border-bottom: none !important;
+      }
+      .nav-links > li.nav-call-item > a.nav-call-link {
+        background: var(--primary);
+        color: #000000;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.9rem 1rem;
+        border-radius: 50px;
+        font-weight: 600;
+      }
+      .nav-links > li.nav-call-item > a.nav-call-link:hover {
+        background: var(--primary-hover);
+        color: #000000;
+        padding-left: 1rem;
+      }
+      .nav-call-link i { color: #000000; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="M&M Kitchen Fitting Services Home">
+        <img src="logo.png" alt="M&M Kitchen Fitting Services logo">
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#services">Services</a></li>
+          <li>
+            <a href="#about">About <i class="fas fa-chevron-down" style="font-size:0.6rem; margin-left:0.2rem;"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#about">Meet Martin &amp; Margaret</a></li>
+              <li><a href="#why">Why Choose Us</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li class="dropdown-divider"></li>
+              <li><a href="#payment">Payment &amp; Guarantee</a></li>
+            </ul>
+          </li>
+          <li>
+            <a href="#services">Kitchens <i class="fas fa-chevron-down" style="font-size:0.6rem; margin-left:0.2rem;"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#services">Full Kitchen Fitting</a></li>
+              <li><a href="#services">Worktop Installation</a></li>
+              <li><a href="#services">Compact Laminate Worktops</a></li>
+              <li class="dropdown-divider"></li>
+              <li><a href="#services">Wren Kitchen Specialists</a></li>
+              <li><a href="#services">Appliance Fitting</a></li>
+              <li><a href="#services">Kitchen Refits</a></li>
+            </ul>
+          </li>
+          <li><a href="#areas">Areas</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li class="nav-call-item">
+            <a href="tel:+441482000000" class="nav-call-link">
+              <i class="fas fa-phone-alt"></i>
+              <span>Call 01482 000 000</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="tel:+441482000000" class="header-phone">
+          <i class="fas fa-phone-alt"></i>
+          <span>01482 000 000</span>
+        </a>
+        <a href="#quote" class="btn btn-primary">
+          <i class="fas fa-calculator"></i> Get a Free Quote
+        </a>
+      </div>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fas fa-award"></i>
+            5-Star Rated · 17+ Years Experience
+          </div>
+          <h1>
+            Precision Kitchen Fitting, <span class="accent">Crafted to Perfection</span>
+          </h1>
+          <p>
+            Martin &amp; Margaret bring meticulous attention to detail to every kitchen across Hull and Yorkshire — from full refits and compact laminate worktops to Wren kitchen installations.
+          </p>
+          <div class="hero-buttons">
+            <a href="#quote" class="btn btn-primary">
+              <i class="fas fa-calculator"></i> Get a Free Quote
+            </a>
+            <a href="tel:+441482000000" class="btn btn-secondary">
+              <i class="fas fa-phone-alt"></i> Call 01482 000 000
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-number">61+</div>
+              <div class="hero-stat-label">5-Star Reviews</div>
+            </div>
+            <div>
+              <div class="hero-stat-number">17+</div>
+              <div class="hero-stat-label">Years Experience</div>
+            </div>
+            <div>
+              <div class="hero-stat-number">100%</div>
+              <div class="hero-stat-label">Satisfaction Focus</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-stack">
+            <div class="hero-card">
+              <div class="hero-card-header">
+                <div class="hero-card-icon">
+                  <i class="fas fa-tools"></i>
+                </div>
+                <div>
+                  <h4>Complete Kitchen Service</h4>
+                  <span>One Team, Every Detail</span>
+                </div>
+              </div>
+              <div class="hero-service-list">
+                <div class="hero-service-item">
+                  <i class="fas fa-kitchen-set"></i>
+                  Full Kitchen Fitting &amp; Refits
+                </div>
+                <div class="hero-service-item">
+                  <i class="fas fa-ruler-combined"></i>
+                  Worktop Installation &amp; Jointing
+                </div>
+                <div class="hero-service-item">
+                  <i class="fas fa-star"></i>
+                  Wren Kitchen Specialists
+                </div>
+              </div>
+            </div>
+            <div class="hero-floating-card fc-1">
+              <i class="fas fa-shield-alt"></i>
+              <span>Fully Insured<br>&amp; Guaranteed</span>
+            </div>
+            <div class="hero-floating-card fc-2">
+              <i class="fas fa-check-circle"></i>
+              <span>Free No-Obligation<br>Quotes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRUST BAR ==================== -->
+  <div class="trust-bar">
+    <div class="container">
+      <div class="trust-bar-inner">
+        <div class="trust-item">
+          <i class="fas fa-check-circle"></i> 5-Star MyBuilder Rated
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-check-circle"></i> 17+ Years Experience
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-check-circle"></i> Wren Kitchen Specialists
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-check-circle"></i> Compact Laminate Experts
+        </div>
+        <div class="trust-item">
+          <i class="fas fa-check-circle"></i> Serving Hull &amp; Yorkshire
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Expert Kitchen Fitting Services</h2>
+        <p class="section-subtitle">
+          From a single worktop replacement to a complete kitchen transformation — we handle every aspect with precision and care.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-kitchen-set"></i></div>
+          <h3>Full Kitchen Fitting</h3>
+          <p>Complete kitchen installations from start to finish. We remove your old kitchen, prepare the space, and fit your new cabinets, worktops, and appliances with meticulous attention to detail.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-ruler-combined"></i></div>
+          <h3>Worktop Installation</h3>
+          <p>Precision cutting and fitting of all worktop types, including compact laminate, quartz, and solid surface. Seamless joints and flawless finishes are our signature.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Compact Laminate Worktops</h3>
+          <p>Specialists in compact laminate worktops — cutting to size, undermounted sinks, hob fitting, and drainage grooves. Durable, hygienic, and beautifully finished.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-star"></i></div>
+          <h3>Wren Kitchen Specialists</h3>
+          <p>Extensive knowledge and experience fitting Wren kitchens. We understand the system and can advise on the best layout and assembly for a perfect result.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-plug"></i></div>
+          <h3>Appliance Fitting</h3>
+          <p>Professional installation of ovens, hobs, extractors, dishwashers, washing machines, and fridge-freezers — safely connected and perfectly aligned.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-sync-alt"></i></div>
+          <h3>Kitchen Refits &amp; Refresh</h3>
+          <p>Sometimes you don't need a full replacement. We can refresh your kitchen with new doors, worktops, sinks, or a complete reconfiguration to maximise your space.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-door-open"></i></div>
+          <h3>Cabinet Assembly &amp; Hanging</h3>
+          <p>Expert assembly of flat-pack cabinets and precise hanging of wall and base units. Doors, drawers, and plinths aligned to perfection.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-sink"></i></div>
+          <h3>Sink &amp; Hob Installation</h3>
+          <p>Undermounted sinks, inset sinks, and all hob types fitted with precise cut-outs and secure connections. Drainage grooves and sealing done right.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon"><i class="fas fa-brush"></i></div>
+          <h3>Finishing Touches</h3>
+          <p>Kickboards, plinths, end panels, handles, and splashbacks — the details that make a kitchen feel complete. We leave your space clean, tidy, and ready to enjoy.</p>
+          <a href="#quote" class="service-link">Get a Quote <i class="fas fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY CHOOSE ==================== -->
+  <section class="section why-section" id="why">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Why M&amp;M</span>
+        <h2 class="section-title">A Higher Standard of Kitchen Fitting</h2>
+        <p class="section-subtitle">
+          We combine years of hands-on experience with a genuine passion for craftsmanship — and it shows in every kitchen we complete.
+        </p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-number">01</div>
+          <h4>5-Star Rated Team</h4>
+          <p>With 61+ five-star reviews on MyBuilder, our reputation is built on quality, reliability, and happy customers across Yorkshire.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">02</div>
+          <h4>Meticulous Attention to Detail</h4>
+          <p>From seamless worktop joints to perfectly aligned cabinet doors, we notice the details that others might miss.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">03</div>
+          <h4>17+ Years Experience</h4>
+          <p>Martin has over 17 years of experience assembling and fitting kitchens and furniture — there's no problem we haven't solved.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">04</div>
+          <h4>Honest, Transparent Pricing</h4>
+          <p>We provide clear, no-obligation quotes and keep you informed throughout. No surprises, no hidden costs.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">05</div>
+          <h4>Clean &amp; Tidy Workmanship</h4>
+          <p>We respect your home. We work efficiently, clean as we go, and leave your kitchen spotless at the end of every day.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-number">06</div>
+          <h4>Friendly, Personal Service</h4>
+          <p>Martin and Margaret work as a team, treating every customer like a neighbour. You'll always deal with the people doing the work.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT / TEAM ==================== -->
+  <section class="section doctor-section" id="about">
+    <div class="container">
+      <div class="doctor-grid">
+        <div class="doctor-image-wrapper">
+          <div class="doctor-image-placeholder">
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&q=80" alt="Martin and Margaret — M&M Kitchen Fitting Services team">
+          </div>
+          <div class="doctor-credential-badge">
+            <i class="fas fa-award"></i>
+            <span>5-Star Rated<br>MyBuilder Team</span>
+          </div>
+        </div>
+
+        <div class="doctor-content">
+          <span class="section-label">Meet Your Fitters</span>
+          <h2>Martin &amp; Margaret</h2>
+          <p class="doctor-title">Kitchen Fitting Specialists | Hull &amp; Yorkshire</p>
+          <p>M&amp;M Kitchen Fitting Services is a family-run business built on a simple philosophy: do the job properly, treat people fairly, and take pride in every detail. Martin brings over 17 years of hands-on experience in kitchen and furniture assembly, while Margaret ensures every project runs smoothly from first enquiry to final handover.</p>
+          <p>Together, they have transformed kitchens across Hull, York, Leeds, Grimsby, Scarborough, and beyond. Whether it's a compact laminate worktop replacement or a full Wren kitchen installation, Martin and Margaret approach every job with the same level of care and precision.</p>
+
+          <div class="doctor-credentials-list">
+            <div class="doctor-credential-item"><i class="fas fa-check"></i> 17+ Years Experience</div>
+            <div class="doctor-credential-item"><i class="fas fa-check"></i> 61+ 5-Star Reviews</div>
+            <div class="doctor-credential-item"><i class="fas fa-check"></i> Wren Kitchen Specialists</div>
+            <div class="doctor-credential-item"><i class="fas fa-check"></i> Compact Laminate Experts</div>
+            <div class="doctor-credential-item"><i class="fas fa-check"></i> Fully Insured</div>
+            <div class="doctor-credential-item"><i class="fas fa-check"></i> Free Quotes</div>
+            <div class="doctor-credential-item"><i class="fas fa-check"></i> Serving Hull &amp; Yorkshire</div>
+            <div class="doctor-credential-item"><i class="fas fa-check"></i> Clean &amp; Tidy</div>
+          </div>
+
+          <a href="#quote" class="btn btn-primary">
+            <i class="fas fa-calculator"></i> Request Your Free Quote
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROCESS ==================== -->
+  <section class="section process-section" id="process">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">How It Works</span>
+        <h2 class="section-title">Your Kitchen Fitting Journey</h2>
+        <p class="section-subtitle">
+          A clear, straightforward process from your first call to the final finish — designed to keep you informed and confident.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-step">
+          <div class="process-step-number">1</div>
+          <h4>Free Consultation</h4>
+          <p>Call or message us to discuss your project. We'll arrange a convenient time to visit, assess the space, and understand your goals.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-step-number">2</div>
+          <h4>Detailed Quote</h4>
+          <p>We provide a clear, itemised quote with no obligation. We'll also advise on the best materials and layout for your budget.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-step-number">3</div>
+          <h4>Preparation &amp; Removal</h4>
+          <p>On the agreed date, we carefully remove your old kitchen and prepare the space, protecting your floors and walls as we work.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-step-number">4</div>
+          <h4>Installation</h4>
+          <p>Cabinets, worktops, sinks, hobs, and appliances are fitted with precision. We keep you updated throughout the process.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-step-number">5</div>
+          <h4>Finishing Touches</h4>
+          <p>Kickboards, plinths, handles, and splashbacks are added. We check every detail and make any final adjustments.</p>
+        </div>
+        <div class="process-step">
+          <div class="process-step-number">6</div>
+          <h4>Handover &amp; Aftercare</h4>
+          <p>We clean the space, walk you through the finished kitchen, and provide aftercare advice. Our relationship doesn't end at handover.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Client Stories</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">
+          Real reviews from real customers across Hull and Yorkshire — 5 stars, every time.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"We are really pleased with the worktops we have just had fitted by Martin and Margaret. Our walls are not square which made the job very difficult but the worktops look great. M and M are very professional and skilled at what they do."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PG</div>
+            <div class="testimonial-author-info"><strong>Paul G.</strong><span>Goole · Kitchen Worktops</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"Martin did an excellent job fitting our kitchen. As the work progressed, we discovered the existing kitchen was in a much worse state than we had initially thought. Martin handled this really well, ensuring everything was completed to a high-quality finish. Very detail-oriented."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SW</div>
+            <div class="testimonial-author-info"><strong>Sophie W.</strong><span>York · Full Kitchen Refit</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"Arrived punctually, hard working. Stayed until the job was finished. Martin and Margaret work very well as a team. Clean and tidy and have a keen eye for detail."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JG</div>
+            <div class="testimonial-author-info"><strong>J. G.</strong><span>Grimsby · Worktops &amp; Doors</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"My only regret is not calling them sooner. If there's something Martin doesn't know about kitchen fitting then it isn't worth knowing. He provided loads of advice and ideas. The counters look absolutely amazing. Honestly 10/10, hire anyone else at your peril."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">NL</div>
+            <div class="testimonial-author-info"><strong>Nick L.</strong><span>Leeds · Counter Fitting</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"M &amp; M did a perfect job for us. They fitted our new compact laminate worktop and splashbacks. Their work was excellent and very professional. I would recommend them to anyone who needs a kitchen doing."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MC</div>
+            <div class="testimonial-author-info"><strong>Mrs C.</strong><span>Castleford · Worktop &amp; Splashback</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text">"First class workmanship. M&amp;M are a great team together. If you want a first class job doing at a very reasonable price don't hesitate to contact them. Martin even came back at his own expense to correct a cupboard. Very impressed."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MB</div>
+            <div class="testimonial-author-info"><strong>MyBuilder User</strong><span>Kitchen Finishing</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="google-review-cta">
+        <div class="google-review-stars">★★★★★</div>
+        <a
+          href="https://www.mybuilder.com/profile/kitchen_fitter_71/reviews"
+          class="google-review-link"
+          target="_blank"
+          rel="noopener noreferrer">
+          <i class="fab fa-google"></i>
+          See more reviews on MyBuilder
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== PAYMENT & GUARANTEE (Light) ==================== -->
+  <section class="section insurance-section light-section" id="payment">
+    <div class="container">
+      <div class="insurance-grid">
+        <div class="insurance-content">
+          <span class="section-label">Payment &amp; Peace of Mind</span>
+          <h2>Simple Payment &amp; Our Guarantee</h2>
+          <p>We believe in keeping things straightforward. Clear quotes, fair prices, and a commitment to putting things right if they're not. For larger projects, we're happy to discuss staged payments.</p>
+
+          <h4 style="font-size:0.9rem; text-transform:uppercase; letter-spacing:0.08em; color:#1a1a1a; margin-bottom:1rem;">Accepted Payments</h4>
+          <div class="insurance-logos">
+            <span class="insurance-logo-item">Bank Transfer</span>
+            <span class="insurance-logo-item">Cash</span>
+            <span class="insurance-logo-item">Debit Card</span>
+            <span class="insurance-logo-item">Credit Card</span>
+          </div>
+
+          <h4 style="font-size:0.9rem; text-transform:uppercase; letter-spacing:0.08em; color:#1a1a1a; margin-bottom:1rem;">Our Promises</h4>
+          <div class="financing-cards">
+            <div class="financing-card">
+              <div class="financing-card-icon"><i class="fas fa-file-invoice"></i></div>
+              <div class="financing-card-info"><strong>Free, No-Obligation Quotes</strong><span>Clear, itemised pricing before any work begins.</span></div>
+              <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="financing-card">
+              <div class="financing-card-icon"><i class="fas fa-shield-alt"></i></div>
+              <div class="financing-card-info"><strong>Workmanship Guarantee</strong><span>We stand behind our work and will fix any issues.</span></div>
+              <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="financing-card">
+              <div class="financing-card-icon"><i class="fas fa-clock"></i></div>
+              <div class="financing-card-info"><strong>Reliable &amp; Punctual</strong><span>We turn up when we say we will and finish when we say we will.</span></div>
+              <i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="financing-card">
+              <div class="financing-card-icon"><i class="fas fa-broom"></i></div>
+              <div class="financing-card-info"><strong>Clean &amp; Tidy</strong><span>We respect your home and leave it spotless.</span></div>
+              <i class="fas fa-chevron-right"></i>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div style="background:#ffffff; border:1px solid #E5E5E5; border-radius:var(--radius-lg); padding:2rem;">
+            <h4 style="margin-bottom:1rem; color:#1a1a1a;">Why Customers Trust Us</h4>
+            <ul style="display:flex; flex-direction:column; gap:0.75rem;">
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.9rem; color:#1a1a1a;"><i class="fas fa-check-circle" style="color:var(--primary-dark);"></i> 61+ Five-Star Reviews</li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.9rem; color:#1a1a1a;"><i class="fas fa-check-circle" style="color:var(--primary-dark);"></i> 17+ Years Experience</li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.9rem; color:#1a1a1a;"><i class="fas fa-check-circle" style="color:var(--primary-dark);"></i> Fully Insured</li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.9rem; color:#1a1a1a;"><i class="fas fa-check-circle" style="color:var(--primary-dark);"></i> Wren Kitchen Specialists</li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.9rem; color:#1a1a1a;"><i class="fas fa-check-circle" style="color:var(--primary-dark);"></i> Compact Laminate Experts</li>
+              <li style="display:flex; align-items:center; gap:0.6rem; font-size:0.9rem; color:#1a1a1a;"><i class="fas fa-check-circle" style="color:var(--primary-dark);"></i> Personal, Friendly Service</li>
+            </ul>
+            <a href="#quote" class="btn btn-primary" style="margin-top:1.5rem; width:100%;">
+              <i class="fas fa-calculator"></i> Get Your Free Quote
+            </a>
+          </div>
+
+          <div style="background:#111111; border:1px solid var(--border-color); border-radius:var(--radius-lg); padding:2rem; margin-top:1.5rem; color:var(--text-secondary);">
+            <h4 style="color:#ffffff; margin-bottom:0.75rem;">Ready to Start?</h4>
+            <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:1.25rem;">Call us today or fill out the quote form. We'll get back to you promptly.</p>
+            <a href="tel:+441482000000" class="btn btn-outline-white" style="width:100%;">
+              <i class="fas fa-phone-alt"></i> Call 01482 000 000
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== AREAS ==================== -->
+  <section class="section light-section" id="areas">
+    <div class="container">
+      <div class="areas-wrap">
+        <div>
+          <span class="section-label">Where We Work</span>
+          <h2 style="margin-bottom:1rem;">Serving Hull &amp; Yorkshire</h2>
+          <p style="font-size:0.95rem; color:#4a4a4a; margin-bottom:1.5rem;">Based in Hull, we cover a wide area across Yorkshire and Lincolnshire. If you're not sure whether we cover your area, just give us a call — we're happy to help.</p>
+          <div style="display:flex; gap:0.75rem; flex-wrap:wrap;">
+            <a href="#quote" class="btn btn-primary"><i class="fas fa-calculator"></i> Check Your Area</a>
+            <a href="tel:+441482000000" class="btn btn-secondary"><i class="fas fa-phone-alt"></i> Call the Team</a>
+          </div>
+        </div>
+        <div>
+          <div class="areas-inner-card">
+            <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:1rem;">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><strong>Hull &amp; Surrounding Areas</strong><p>Beverley, Cottingham, Hessle, Willerby, Anlaby.</p></div>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.75rem;">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><strong>Wider Yorkshire</strong><p>York, Leeds, Goole, Grimsby, Scarborough, Castleford.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ (Light) ==================== -->
+  <section class="section faq-section light-section" id="faq">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Common Questions</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Answers to the questions we hear most often from customers planning a kitchen project.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do you provide free quotes?<i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes, absolutely. We offer free, no-obligation quotes for all kitchen fitting projects. We'll visit your home, assess the space, discuss your requirements, and provide a clear itemised quote. There's no pressure and no hidden costs.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">What areas do you cover?<i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">We are based in Hull and cover a wide area across Yorkshire and Lincolnshire, including Beverley, Cottingham, Hessle, York, Leeds, Goole, Grimsby, Scarborough, and Castleford. If you're unsure whether we cover your area, please get in touch.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How long does a kitchen fit take?<i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">The timeline depends on the size and complexity of the project. A simple worktop replacement can often be completed in a day, while a full kitchen refit typically takes 3–5 working days. We'll give you a realistic timeframe in your quote and keep you updated throughout.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do you fit Wren kitchens?<i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes, we have extensive experience fitting Wren kitchens. We understand the Wren system and can advise on the best layout and assembly to ensure a perfect result. Many of our 5-star reviews come from customers who chose Wren and trusted us with the installation.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can you supply the kitchen, or do I need to buy it myself?<i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">We are a fitting service rather than a kitchen retailer. Most of our customers purchase their kitchen from a supplier (such as Wren, Howdens, or IKEA) and we handle the installation. We're always happy to advise on what to buy and where, based on our years of experience.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Are you insured?<i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes, we are fully insured. We take the utmost care when working in your home and have appropriate cover in place for your peace of mind.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do you clean up after the job?<i class="fas fa-chevron-down"></i></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Always. We respect your home and work cleanly and tidily throughout the project. We clean as we go and ensure your kitchen is spotless before we leave. Many of our reviews specifically mention how clean and tidy we are.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA / QUOTE ==================== -->
+  <section class="section cta-section" id="quote">
+    <div class="container">
+      <div class="cta-grid">
+        <div class="cta-content">
+          <span class="section-label">Get Started</span>
+          <h2>Request Your Free Quote</h2>
+          <p>Ready to transform your kitchen? Fill out the form or call us directly — we'll get back to you promptly to arrange a convenient time.</p>
+
+          <div class="cta-contact-list">
+            <div class="cta-contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong style="color:#ffffff;">58 Claremont Avenue, Beverley Road</strong><br>
+                <span style="color:var(--text-muted);">Hull, HU6 7LZ</span>
+              </div>
+            </div>
+            <div class="cta-contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <a href="tel:+441482000000" style="color:var(--text-secondary);">01482 000 000</a><br>
+                <span style="color:#555555; font-size:0.8rem;">Mobile: 07000 000 000</span>
+              </div>
+            </div>
+            <div class="cta-contact-item">
+              <i class="fas fa-clock"></i>
+              <div style="font-size:0.85rem; line-height:1.6;">
+                <strong style="color:#ffffff;">Availability</strong><br>
+                Monday – Friday: 8:00 AM – 6:00 PM<br>
+                Saturday: 9:00 AM – 4:00 PM<br>
+                Sunday: Closed
+              </div>
+            </div>
+          </div>
+
+          <div class="map-embed-wrapper">
+            <iframe
+              src="https://www.google.com/maps?q=58+Claremont+Avenue,+Beverley+Road,+Hull,+HU6+7LZ&output=embed"
+              width="100%"
+              height="280"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="M&M Kitchen Fitting Services location map">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="appointment-form-wrapper">
+          <h3>Request a Free Quote</h3>
+          <p>We'll contact you to discuss your project and arrange a visit.</p>
+          <form id="appointmentForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Jane" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Doe" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" placeholder="07000 000 000" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="service">Project Type *</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option value="full-kitchen">Full Kitchen Fitting</option>
+                <option value="worktops">Worktop Installation</option>
+                <option value="compact-laminate">Compact Laminate Worktops</option>
+                <option value="wren">Wren Kitchen Fitting</option>
+                <option value="appliances">Appliance Fitting</option>
+                <option value="refit">Kitchen Refit / Refresh</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message (Optional)</label>
+              <textarea id="message" name="message" placeholder="Tell us about your project, timelines, or any questions..."></textarea>
+            </div>
+            <div class="form-consent">
+              <input type="checkbox" id="smsConsent" name="smsConsent">
+              <label for="smsConsent">I consent to being contacted regarding my quote. Message and data rates may apply.</label>
+            </div>
+            <button type="submit" class="btn btn-teal" style="width:100%;">
+              <i class="fas fa-paper-plane"></i> Submit Quote Request
+            </button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="M&M Kitchen Fitting Services Home">
+            <img src="logo.png" alt="M&M Kitchen Fitting Services logo">
+          </a>
+          <p>Family-run kitchen fitting specialists serving Hull and Yorkshire. 5-star rated, 17+ years experience, and a genuine commitment to quality craftsmanship.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="MyBuilder"><i class="fas fa-hammer"></i></a>
+            <a href="#" aria-label="Google"><i class="fab fa-google"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Full Kitchen Fitting</a></li>
+            <li><a href="#services">Worktop Installation</a></li>
+            <li><a href="#services">Compact Laminate</a></li>
+            <li><a href="#services">Wren Kitchens</a></li>
+            <li><a href="#services">Appliance Fitting</a></li>
+            <li><a href="#services">Kitchen Refits</a></li>
+            <li><a href="#services">Cabinet Assembly</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#why">Why Choose Us</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#areas">Areas Covered</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#quote">Get a Quote</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-contact">
+            <li>
+              <i class="fas fa-map-marker-alt"></i>
+              <span>58 Claremont Avenue, Beverley Road, Hull, HU6 7LZ</span>
+            </li>
+            <li>
+              <i class="fas fa-phone-alt"></i>
+              <a href="tel:+441482000000">01482 000 000</a>
+            </li>
+            <li>
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:info@mmfittingkitchen.co.uk">info@mmfittingkitchen.co.uk</a>
+            </li>
+            <li>
+              <i class="fas fa-clock"></i>
+              <span>Mon–Fri: 8am–6pm<br>Sat: 9am–4pm</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 M&amp;M Kitchen Fitting Services. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== BACK TO TOP ==================== -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ==================== STICKY MOBILE ACTION BAR ==================== -->
+  <div class="mobile-action-bar">
+    <a href="tel:+441482000000" class="mab-call">
+      <i class="fas fa-phone-alt"></i> Call Now
+    </a>
+    <a href="#quote" class="mab-book">
+      <i class="fas fa-calculator"></i> Get a Quote
+    </a>
+  </div>
+
+  <!-- ==================== TOAST ==================== -->
+  <div class="toast" id="toast">
+    <i class="fas fa-check-circle"></i>
+    <span id="toastMessage">Your message has been sent.</span>
+  </div>
+
+  <script>
+    /* ===== Header scroll effect ===== */
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 40) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    });
+
+    /* ===== Mobile navigation toggle ===== */
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    mobileToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      mobileToggle.setAttribute('aria-expanded', isOpen);
+      mobileToggle.innerHTML = isOpen
+        ? '<i class="fas fa-times"></i>'
+        : '<i class="fas fa-bars"></i>';
+    });
+
+    /* Close mobile nav when a link is clicked */
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (navLinks.classList.contains('open')) {
+          navLinks.classList.remove('open');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+          mobileToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        }
+      });
+    });
+
+    /* ===== FAQ accordion ===== */
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const faqItem = button.parentElement;
+        const isOpen = faqItem.classList.contains('open');
+
+        document.querySelectorAll('.faq-item').forEach(item => {
+          item.classList.remove('open');
+          item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        if (!isOpen) {
+          faqItem.classList.add('open');
+          button.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    /* ===== Back to top ===== */
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 400) {
+        backToTop.classList.add('visible');
+      } else {
+        backToTop.classList.remove('visible');
+      }
+    });
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    /* ===== Toast helper ===== */
+    const toast = document.getElementById('toast');
+    const toastMessage = document.getElementById('toastMessage');
+    function showToast(message) {
+      toastMessage.textContent = message;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 4000);
+    }
+
+    /* ===== Quote form handling ===== */
+    const form = document.getElementById('appointmentForm');
+    const formStatus = document.getElementById('formStatus');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      formStatus.className = 'form-status';
+      formStatus.textContent = '';
+
+      const firstName = document.getElementById('firstName').value.trim();
+      const lastName = document.getElementById('lastName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const service = document.getElementById('service').value;
+
+      let errors = [];
+      if (!firstName) errors.push('First name is required.');
+      if (!lastName) errors.push('Last name is required.');
+      if (!phone) errors.push('Phone number is required.');
+      if (!email) errors.push('Email address is required.');
+      if (!service) errors.push('Please select a service type.');
+
+      if (errors.length > 0) {
+        formStatus.className = 'form-status error show';
+        formStatus.innerHTML = '<strong><i class="fas fa-exclamation-circle"></i> Please fix the following:</strong><br>' + errors.join('<br>');
+        return;
+      }
+
+      formStatus.className = 'form-status success show';
+      formStatus.innerHTML = '<strong><i class="fas fa-check-circle"></i> Thank you, ' + firstName + '!</strong><br>Your quote request has been received. We will contact you shortly to discuss your project.';
+      showToast('Quote request sent! We\'ll be in touch soon.');
+      form.reset();
+
+      formStatus.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    /* ===== Smooth anchor scrolling ===== */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === '#') return;
+        const target = document.querySelector(targetId);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
